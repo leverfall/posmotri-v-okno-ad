@@ -50,6 +50,10 @@ ol {
   background-color: #D9D9D9;
 }
 
+.page {
+  display: grid;
+  place-items: center;
+}
 
 .content {
   display: flex;
